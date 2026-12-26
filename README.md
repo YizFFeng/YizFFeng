@@ -1,4 +1,4 @@
-![YizFFeng · Windows tools and interactive worlds](https://raw.githubusercontent.com/YizFFeng/YizFFeng/main/landscape.svg)
+![YizFFeng · Windows tools and interactive worlds](https://raw.githubusercontent.com/YizFFeng/YizFFeng/main/landscape.png)
 
 我学的是量子信息科学，平时喜欢用 C# 和 Python 写 Windows 小工具，也用 Three.js 做离线小游戏和 3D 场景。
 
